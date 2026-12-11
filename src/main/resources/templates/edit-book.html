@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Update Book Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link th:href="@{/css/style.css}" rel="stylesheet">
+</head>
+<body>
+
+<nav class="app-navbar py-3 mb-4">
+    <div class="container">
+        <a th:href="@{/books}" class="brand">Campus Library</a>
+    </div>
+</nav>
+
+<div class="container pb-4" style="max-width: 520px;">
+
+    <div th:if="${error}" class="alert alert-danger" th:text="${error}"></div>
+
+    <div class="page-card p-4">
+        <h4 class="mb-3">Update Book Details</h4>
+
+        <form th:action="@{/books/{id}(id=${book.id})}" th:object="${book}" method="post">
+
+            <div class="mb-3">
+                <label class="form-label">Book Title</label>
+                <input type="text" th:field="*{title}" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Author</label>
+                <input type="text" th:field="*{author}" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">ISBN</label>
+                <input type="text" th:field="*{isbn}" class="form-control" required>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Number of Copies</label>
+                <input type="number" th:field="*{totalCopies}" class="form-control"
+                       min="1" required>
+                <div class="form-text">
+                    Currently free: <span th:text="${book.availableCopies}"></span>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-accent w-100 mb-2">Update Book</button>
+            <a th:href="@{/books}" class="btn btn-outline-secondary w-100">Cancel</a>
+        </form>
+    </div>
+
+</div>
+</body>
+</html>

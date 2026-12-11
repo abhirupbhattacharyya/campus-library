@@ -1,0 +1,83 @@
+:root {
+    --accent: #2f5d8a;
+    --accent-dark: #244a6e;
+    --page-bg: #f4f6f9;
+}
+
+body {
+    background: var(--page-bg);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: #2b2f36;
+}
+
+/* top bar */
+.app-navbar {
+    background: var(--accent);
+    color: #fff;
+}
+.app-navbar .brand {
+    font-weight: 600;
+    font-size: 1.15rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* white rounded cards */
+.page-card {
+    background: #fff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+}
+
+/* tables */
+.table > :not(caption) > * > * {
+    padding: 0.8rem 0.9rem;
+}
+.table thead th {
+    background: #eef2f7;
+    color: #4a5565;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    border-bottom: 0;
+}
+.table-hover tbody tr:hover {
+    background: #f7f9fc;
+}
+
+/* main button colour */
+.btn-accent {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+.btn-accent:hover {
+    background: var(--accent-dark);
+    border-color: var(--accent-dark);
+    color: #fff;
+}
+
+/* form fields */
+.form-control:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(47, 93, 138, 0.18);
+}
+
+/* login and sign-up pages: card centred on the screen */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+}
+.auth-title {
+    font-weight: 600;
+    color: var(--accent);
+}
