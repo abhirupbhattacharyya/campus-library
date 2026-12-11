@@ -77,7 +77,18 @@ A librarian account is created automatically on first run:
 Students can create their own account from the sign-up page.
 
 ## 📸 Screenshots
-*Coming soon*
+
+| Login | Registration |
+|---|---|
+| ![Login page](screenshots/login.png) | ![Registration page](screenshots/registration-page.png) |
+
+| Librarian view | Student view |
+|---|---|
+| ![Librarian catalog](screenshots/librarian-catalog.png) | ![Student catalog](screenshots/student-catalog.png) |
+
+| Add a book | Edit a book |
+|---|---|
+| ![Add book page](screenshots/add-book.png) | ![Edit book page](screenshots/edit-book-details.png) |
 
 ## 👤 Author
 - **Abhirup Bhattacharyya**
